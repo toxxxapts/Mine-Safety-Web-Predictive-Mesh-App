@@ -25,4 +25,4 @@ Green - safe.
 Yellow - potentially dangerous.
 Red - dangerous or loss of communication.
 Blue dotted lines - backup mesh route.
-Small dots - miners wearing Smart Helmet 5.0. ]
+Small dots - miners wearing Smart Helmet 5.0.]
