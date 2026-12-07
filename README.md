@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35964126/README.md)[Uploading README.md…
+
 Smart Helmet 5.0 - Predictive Mesh Mine Safety Web App
 This is a browser-based version of the prototype. No Python, Streamlit, FastAPI, or library installations are required.
 
@@ -10,8 +10,8 @@ If your browser blocks local files, open the project folder in a terminal and ru
 
 python -m http.server 8000
 Then open:
-
 http://localhost:8000
+
 How to Use
 Start - launches the simulation.
 Pause - pauses time.
@@ -25,4 +25,4 @@ Green - safe.
 Yellow - potentially dangerous.
 Red - dangerous or loss of communication.
 Blue dotted lines - backup mesh route.
-Small dots - miners wearing Smart Helmet 5.0. ]()
+Small dots - miners wearing Smart Helmet 5.0. ]
