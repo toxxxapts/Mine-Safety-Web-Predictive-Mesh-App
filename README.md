@@ -1,42 +1,28 @@
 [README.md](https://github.com/user-attachments/files/35964126/README.md)[Uploading README.md…
-# Smart Helmet 5.0 — Predictive Mesh Mine Safety Web App
+Smart Helmet 5.0 - Predictive Mesh Mine Safety Web App
+This is a browser-based version of the prototype. No Python, Streamlit, FastAPI, or library installations are required.
 
-Это браузерная версия прототипа. Python, Streamlit, FastAPI и установка библиотек не нужны.
+How to Open
+Unzip the ZIP folder.
+Double-click the index.html file.
+Click Start.
+If your browser blocks local files, open the project folder in a terminal and run:
 
-## Как открыть
-
-1. Распакуйте ZIP-папку.
-2. Откройте файл `index.html` двойным кликом.
-3. Нажмите `Старт`.
-
-Если браузер блокирует локальные файлы, откройте папку проекта в терминале и выполните:
-
-```bash
 python -m http.server 8000
-```
+Then open:
 
-Потом откройте:
-
-```text
 http://localhost:8000
-```
-
-
-## Как использовать
-
-- `Старт` — запускает симуляцию.
-- `Пауза` — останавливает время.
-- `Сброс` — очищает состояние и возвращает встроенную симуляцию.
-- `Встроенная симуляция` — включает обычный predictive-сценарий с постепенным ростом риска.
-- `Сбой узла 3` / `Сбой узла 4` — имитирует потерю mesh-узла. Схема перестраивает маршруты через резервные связи.
-- `Авария в E` — запускает аварийный сценарий в забое E.
-- `Загрузить CSV` — можно загрузить внешний файл с показателями датчиков.
-
-## Цвета
-
-- Зеленый — безопасно.
-- Желтый — потенциально опасно.
-- Красный — опасно или потеря связи.
-- Голубые пунктирные линии — резервный mesh-обход.
-- Маленькие точки — шахтеры со Smart Helmet 5.0.
-]()
+How to Use
+Start - launches the simulation.
+Pause - pauses time.
+Reset - clears the state and returns to the built-in simulation.
+Built-in Simulation - enables the standard predictive scenario with a gradual increase in risk.
+Node 3 Failure / Node 4 Failure - simulates the loss of a mesh node. The network reconfigures routes via backup links.
+Emergency in E - triggers an emergency scenario in Face E.
+Load CSV - allows you to load an external file containing sensor readings.
+Colors
+Green - safe.
+Yellow - potentially dangerous.
+Red - dangerous or loss of communication.
+Blue dotted lines - backup mesh route.
+Small dots - miners wearing Smart Helmet 5.0. ]()
